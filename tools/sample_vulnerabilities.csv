@@ -1,0 +1,9 @@
+id,asset,title,cvss,discovered,status
+VULN-001,api.example.com,Устаревшая версия библиотеки с известной RCE,9.8,2026-12-01,open
+VULN-002,app.example.com,Отсутствует rate limiting на эндпоинте /login,7.5,2026-11-20,open
+VULN-003,cdn.example.com,Не настроен HSTS,4.3,2026-11-15,fixed
+VULN-004,app.example.com,Раскрытие stack trace в ответах об ошибках,5.3,2026-11-28,open
+VULN-005,admin.example.com,Слабые пароли административных аккаунтов,8.1,2026-12-05,accepted
+VULN-006,mail.example.com,Не настроены SPF и DKIM,6.1,2026-10-01,open
+VULN-007,app.example.com,IDOR в /api/orders/{id},8.6,2026-11-25,open
+VULN-008,app.example.com,Отсутствует защита от перебора на восстановлении пароля,7.2,2026-11-10,fixed
