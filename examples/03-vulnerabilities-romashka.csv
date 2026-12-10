@@ -1,0 +1,13 @@
+id,asset,title,cvss,discovered,status
+ROM-001,shop.romashka.ru,Устаревшая версия jQuery с известными XSS,5.4,2026-12-02,open
+ROM-002,api.romashka.ru,IDOR в /api/v1/orders — доступ к чужим заказам,8.6,2026-12-02,open
+ROM-003,shop.romashka.ru,SQL-инъекция в поиске по каталогу,9.8,2026-12-03,open
+ROM-004,admin.romashka.ru,Панель администратора доступна из интернета без VPN,9.1,2026-11-30,open
+ROM-005,shop.romashka.ru,Отсутствует rate limiting на эндпоинте /login,7.5,2026-12-04,open
+ROM-006,mail.romashka.ru,Не настроены SPF и DKIM,6.1,2026-11-18,open
+ROM-007,shop.romashka.ru,Раскрытие stack trace в ответах об ошибках,5.3,2026-11-20,fixed
+ROM-008,cdn.romashka.ru,Не настроен HSTS,3.7,2026-11-19,open
+ROM-009,api.romashka.ru,Нет ограничения размера загружаемых файлов,6.5,2026-12-05,open
+ROM-010,shop.romashka.ru,Session cookie без флага Secure,4.3,2026-12-05,open
+ROM-011,vpn.romashka.ru,Слабый шифр в конфигурации VPN,7.4,2026-11-21,accepted
+ROM-012,shop.romashka.ru,Отсутствует защита от clickjacking,4.3,2026-12-06,false_positive
